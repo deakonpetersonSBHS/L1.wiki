@@ -12,5 +12,15 @@ what vars , constants and function are needed
 -add details to the functions
 
 var playerXpos = num
-var playerXpos = num
-var playerXpos = num
+var playerYpos = num
+var playerXspeed = num
+var playerYspeed = num
+
+functions 
+make players move 
+make asteroids move 
+
+creatEnemies 
+get enemies variables 
+
+
