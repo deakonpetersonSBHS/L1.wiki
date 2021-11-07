@@ -22,5 +22,6 @@ make asteroids move
 
 creatEnemies 
 get enemies variables 
-
+ Variables:
+canvas, canvas Context, difficulty, pass, minspeed, playerXpos, playerYpos, playerXspeed, playerYspeed, PLAYER_SIZE
 
